@@ -316,7 +316,7 @@ struct CinemaView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 20) {
                     Image("Brand").resizable().scaledToFit().frame(height: 110).frame(maxWidth: .infinity)
-                    Text("Epremki Kino • iOS 1.0.2").font(.title2.bold())
+                    Text("Epremki Kino • iOS 1.0.3").font(.title2.bold())
                     Link("epremki.eu", destination: URL(string: "https://epremki.eu")!)
                     Toggle("Widok kafelków", isOn: $library.tiles)
                     Button("Odśwież katalog") { info = false; load(current, push: false) }.buttonStyle(CinemaButtonStyle())

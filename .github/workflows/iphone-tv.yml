@@ -1,7 +1,7 @@
 name: Epremki iPhone TV
 on:
   push:
-    branches: ['ios/epremki-tv-1.0.2']
+    branches: ['ios/epremki-tv-1.0.3']
     paths: ['epremki-iphone/**', '.github/workflows/iphone-tv.yml']
 permissions:
   contents: read
