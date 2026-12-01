@@ -1,0 +1,20 @@
+name: Epremki iPhone TV
+on:
+  push:
+    branches: ['ios/epremki-tv-1.0.2']
+    paths: ['epremki-iphone/**', '.github/workflows/iphone-tv.yml']
+permissions:
+  contents: read
+jobs:
+  iphone:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash tools/build-ios.sh
+        working-directory: epremki-iphone
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Epremki-iPhone-TV
+          path: epremki-iphone/dist/*.ipa
+          if-no-files-found: error
