@@ -2,9 +2,9 @@
   "schema": 1,
   "name": "MK Canal+ E2",
   "package": "enigma2-plugin-extensions-canale2test",
-  "version": "0.6.1",
-  "url": "https://raw.githubusercontent.com/bimer535/Aktualizacja-Listy/main/mk-canal-e2/packages/MK_Canal_E2_0.6.1.ipk",
-  "sha256": "5f9746ed7538c0cf1c71e9794e6865f7299ef7620970013c704b965998da275e",
-  "size": 57184,
-  "notes": "Tylko TV. Dodano automatyczne odnawianie zapisanej sesji sprawdzonym mechanizmem po błędzie inicjalizacji -3, przy odświeżaniu kanałów i odtwarzaniu. Zachowane CH+/CH− i najwyższa dostępna jakość. Nie zmienia logowania nowego konta."
+  "version": "0.7.0",
+  "url": "https://raw.githubusercontent.com/bimer535/Aktualizacja-Listy/main/mk-canal-e2/packages/MK_Canal_E2_0.7.0.ipk",
+  "sha256": "57fd47abc68c667628f17f1ce520534ac4063f98784805c0d8de4eb85e0c7cf0",
+  "size": 355100,
+  "notes": "Nowy przewodnik HD i Full HD. Kafelki kanałów z EPG, czas do końca i następna audycja. Kolejność według bukietów TV. Lewo/prawo zmienia kategorię. INFO otwiera pełny opis."
 }
