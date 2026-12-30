@@ -1,8 +1,10 @@
 {
   "package": "pl.bimertv.player",
-  "versionName": "0.1.9",
-  "versionCode": 10,
-  "size": 8319724,
-  "sha256": "bcd23fb5e9a8cb66acd4a2b1b0f6f40fc078e7a9424f06ccbecddc6359b61695",
-  "notes": "Bimer Player • Prześlij własną listę przez QR. Aktywacja przez administratora nadal dostępna."
+  "versionName": "0.1.10",
+  "versionCode": 11,
+  "size": 8442716,
+  "sha256": "2f4dd668c8ca13d67f43f47097eae1572d486e5f8260f8ac4d74a696f67340aa",
+  "notes": "Bimer IPTV Player • Nowa ikona, automatyczny język PL, DE lub EN oraz ręczny wybór w ustawieniach. Informacja o cenie licencji.",
+  "notes_de": "Bimer IPTV Player • Neues Symbol, automatische Sprachauswahl (PL, DE, EN), manuelle Auswahl in den Einstellungen und Lizenzpreis.",
+  "notes_en": "Bimer IPTV Player • New icon, automatic language detection (PL, DE, EN), manual selection in Settings and licence pricing."
 }
