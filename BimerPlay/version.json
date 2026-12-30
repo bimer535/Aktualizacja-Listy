@@ -1,10 +1,10 @@
 {
   "package": "pl.bimertv.player",
-  "versionName": "0.1.13",
-  "versionCode": 14,
+  "versionName": "0.1.14",
+  "versionCode": 15,
   "size": 8446812,
-  "sha256": "02c572c3901b649cab9bf73887ebc18e2a3eb0eeea80d3074e204bce063035ff",
-  "notes": "Lista kanałów dopasowuje liczbę pozycji na stronie do ekranu. Strzałki w lewo i w prawo pokazują kolejne pełne ekrany bez pomijania kanałów. Status licencji jest w ustawieniach.",
-  "notes_de": "Die Senderliste passt sich der Bildschirmhöhe an. Links und rechts blättern um eine Bildschirmseite, ohne Sender zu überspringen. Der Lizenzstatus steht in den Einstellungen.",
-  "notes_en": "The channel list fits your screen. Left and right move one screen at a time without skipping channels. Licence status is in Settings."
+  "sha256": "14e19cfa6ff55a1da38d8a7c99ef4ab9544d43cb981f9990c605afe99a55090a",
+  "notes": "Przytrzymaj ←, aby przejść do kategorii z dowolnej strony. Góra i dół przewijają kanały po kolei. Lewo i prawo zmieniają cały ekran. Aplikacja sprawdza aktualizacje przy uruchomieniu. Przycisk wczytania listy pojawia się po jej przypisaniu. W Filmach ukryliśmy rozpoznane nagłówki grup.",
+  "notes_de": "Halte ← gedrückt, um von jeder Seite aus zu den Kategorien zu gelangen. Oben und unten wechseln zum benachbarten Sender. Links und rechts blättern seitenweise. Automatische Update-Suche beim Start. Die Ladeoption erscheint nur für zugewiesene Listen. Erkannte Gruppenüberschriften werden unter Filme ausgeblendet.",
+  "notes_en": "Hold ← to go to categories from any page. Up and down move one channel at a time across page boundaries. Left and right move one screen at a time. Automatic update checks at launch. Device settings show the playlist download button only when a playlist is assigned. Recognized group headers are hidden in Movies."
 }
