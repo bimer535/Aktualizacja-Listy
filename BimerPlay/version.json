@@ -1,8 +1,8 @@
 {
   "package": "pl.bimertv.player",
-  "versionName": "0.1.8",
-  "versionCode": 9,
-  "size": 8307378,
-  "sha256": "75876ff821dcc7f1b5090eb466e2b42a5b0f796f4311b49b94bfdc297d2402af",
-  "notes": "Czytelny identyfikator urządzenia, prostsza aktywacja i aktualizacje przez GitHub."
+  "versionName": "0.1.9",
+  "versionCode": 10,
+  "size": 8319724,
+  "sha256": "bcd23fb5e9a8cb66acd4a2b1b0f6f40fc078e7a9424f06ccbecddc6359b61695",
+  "notes": "Bimer Player • Prześlij własną listę przez QR. Aktywacja przez administratora nadal dostępna."
 }
