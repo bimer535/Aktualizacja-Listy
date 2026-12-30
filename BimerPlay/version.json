@@ -1,10 +1,10 @@
 {
   "package": "pl.bimertv.player",
-  "versionName": "0.1.12",
-  "versionCode": 13,
-  "size": 8442716,
-  "sha256": "921a8236a592a61ff4f545c53987640998e50f3572bcc41a725c9ce34d4b94c3",
-  "notes": "Na liście kanałów strzałki w lewo i w prawo zmieniają strony. Archiwum TV znajdziesz w kategoriach. Łatwiejszy dostęp do wyszukiwarki i ustawień, wyraźniejsze zaznaczenie i przewijanie programu TV pilotem.",
-  "notes_de": "Links und rechts blättern durch die Senderliste. Das TV-Archiv findest du in den Kategorien. Einfacherer Zugriff auf Suche und Einstellungen, klarere Markierung und bessere Navigation im TV-Programm.",
-  "notes_en": "Use left and right to page through channels. Find TV archive under Categories. Easier access to search and settings, clearer selection and improved TV guide navigation."
+  "versionName": "0.1.13",
+  "versionCode": 14,
+  "size": 8446812,
+  "sha256": "02c572c3901b649cab9bf73887ebc18e2a3eb0eeea80d3074e204bce063035ff",
+  "notes": "Lista kanałów dopasowuje liczbę pozycji na stronie do ekranu. Strzałki w lewo i w prawo pokazują kolejne pełne ekrany bez pomijania kanałów. Status licencji jest w ustawieniach.",
+  "notes_de": "Die Senderliste passt sich der Bildschirmhöhe an. Links und rechts blättern um eine Bildschirmseite, ohne Sender zu überspringen. Der Lizenzstatus steht in den Einstellungen.",
+  "notes_en": "The channel list fits your screen. Left and right move one screen at a time without skipping channels. Licence status is in Settings."
 }
