@@ -1,10 +1,10 @@
 {
   "package": "pl.bimertv.player",
-  "versionName": "0.1.11",
-  "versionCode": 12,
+  "versionName": "0.1.12",
+  "versionCode": 13,
   "size": 8442716,
-  "sha256": "e79c29b3067c3eabdb015f996f02049e0e2cfaa58c5be2d6d723b6fc7dd6fc8e",
-  "notes": "Samodzielna aktywacja przez QR lub ID urządzenia. 7 dni bezpłatnie, potem 7,99 € jednorazowo przez PayPal. Oddzielne sprawdzanie licencji i wczytywanie listy.",
-  "notes_de": "Aktivierung per QR-Code oder Geräte-ID. 7 Tage kostenlos, danach einmalig 7,99 € per PayPal. Lizenzprüfung und Playlist-Import sind getrennt.",
-  "notes_en": "Activate with a QR code or device ID. 7 days free, then €7.99 once via PayPal. Checking your licence no longer loads a playlist."
+  "sha256": "921a8236a592a61ff4f545c53987640998e50f3572bcc41a725c9ce34d4b94c3",
+  "notes": "Na liście kanałów strzałki w lewo i w prawo zmieniają strony. Archiwum TV znajdziesz w kategoriach. Łatwiejszy dostęp do wyszukiwarki i ustawień, wyraźniejsze zaznaczenie i przewijanie programu TV pilotem.",
+  "notes_de": "Links und rechts blättern durch die Senderliste. Das TV-Archiv findest du in den Kategorien. Einfacherer Zugriff auf Suche und Einstellungen, klarere Markierung und bessere Navigation im TV-Programm.",
+  "notes_en": "Use left and right to page through channels. Find TV archive under Categories. Easier access to search and settings, clearer selection and improved TV guide navigation."
 }
