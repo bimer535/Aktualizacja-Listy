@@ -1,10 +1,10 @@
 {
   "package": "pl.bimertv.player",
-  "versionName": "0.1.10",
-  "versionCode": 11,
+  "versionName": "0.1.11",
+  "versionCode": 12,
   "size": 8442716,
-  "sha256": "2f4dd668c8ca13d67f43f47097eae1572d486e5f8260f8ac4d74a696f67340aa",
-  "notes": "Bimer IPTV Player • Nowa ikona, automatyczny język PL, DE lub EN oraz ręczny wybór w ustawieniach. Informacja o cenie licencji.",
-  "notes_de": "Bimer IPTV Player • Neues Symbol, automatische Sprachauswahl (PL, DE, EN), manuelle Auswahl in den Einstellungen und Lizenzpreis.",
-  "notes_en": "Bimer IPTV Player • New icon, automatic language detection (PL, DE, EN), manual selection in Settings and licence pricing."
+  "sha256": "e79c29b3067c3eabdb015f996f02049e0e2cfaa58c5be2d6d723b6fc7dd6fc8e",
+  "notes": "Samodzielna aktywacja przez QR lub ID urządzenia. 7 dni bezpłatnie, potem 7,99 € jednorazowo przez PayPal. Oddzielne sprawdzanie licencji i wczytywanie listy.",
+  "notes_de": "Aktivierung per QR-Code oder Geräte-ID. 7 Tage kostenlos, danach einmalig 7,99 € per PayPal. Lizenzprüfung und Playlist-Import sind getrennt.",
+  "notes_en": "Activate with a QR code or device ID. 7 days free, then €7.99 once via PayPal. Checking your licence no longer loads a playlist."
 }
